@@ -221,6 +221,29 @@ python -m unittest discover -s tests -t .
 
 The GHMM test needs `hmmlearn`, so it only runs in the SVM-GHMM environment.
 
+## Citing
+
+If you use this code, please cite the paper:
+
+> Glowinsky S, Israel ZH, Heymann S, Bergman H. "Divide and Conquer: Automatic Detection of the Thalamus to
+> Empower DBS Physiological Navigation to the Subthalamic Region." *IEEE Transactions on Neural Systems and
+> Rehabilitation Engineering* 33:2672–2683 (2025). doi:[10.1109/TNSRE.2025.3582777](https://doi.org/10.1109/TNSRE.2025.3582777)
+
+```bibtex
+@article{glowinsky2025divide,
+  author  = {Glowinsky, Stefanie and Israel, Zvi and Heymann, Sami and Bergman, Hagai},
+  title   = {Divide and Conquer: Automatic Detection of the Thalamus to Empower {DBS} Physiological
+             Navigation to the Subthalamic Region},
+  journal = {IEEE Transactions on Neural Systems and Rehabilitation Engineering},
+  volume  = {33},
+  pages   = {2672--2683},
+  year    = {2025},
+  doi     = {10.1109/TNSRE.2025.3582777}
+}
+```
+
+GitHub's "Cite this repository" button gives the same citation, from [CITATION.cff](CITATION.cff).
+
 ## License
 
 This code is released under the GNU General Public License v3.0; see [LICENSE](LICENSE).

@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper in preferred-citation."
+type: software
+title: "Divide and Conquer: automatic detection of the thalamus and STN along DBS trajectories"
+abstract: >-
+  Code for the paper "Divide and Conquer: Automatic Detection of the Thalamus to Empower DBS
+  Physiological Navigation to the Subthalamic Region" (IEEE TNSRE, 2025). It labels every recording
+  site along a deep brain stimulation (DBS) microelectrode trajectory as non-cellular area, thalamus
+  or subthalamic nucleus (STN), using only the sites recorded so far. Two classifiers are implemented,
+  SVM-GHMM and an LSTM, together with the MATLAB feature extraction and the code behind the paper's
+  figures.
+authors:
+  - given-names: Stefanie
+    family-names: Glowinsky
+    orcid: "https://orcid.org/0000-0003-3928-3637"
+    affiliation: "Edmond and Lily Safra Center for Brain Sciences, The Hebrew University of Jerusalem"
+repository-code: "https://github.com/Stefeg/Divide_and_conquer_paper_code"
+license: GPL-3.0-only
+version: 1.0.0
+date-released: "2026-12-29"
+keywords:
+  - deep brain stimulation
+  - subthalamic nucleus
+  - thalamus
+  - microelectrode recording
+  - LSTM
+  - hidden Markov model
+preferred-citation:
+  type: article
+  title: "Divide and Conquer: Automatic Detection of the Thalamus to Empower DBS Physiological Navigation to the Subthalamic Region"
+  authors:
+    - given-names: Stefanie
+      family-names: Glowinsky
+      orcid: "https://orcid.org/0000-0003-3928-3637"
+    - given-names: Zvi
+      family-names: Israel
+    - given-names: Sami
+      family-names: Heymann
+      orcid: "https://orcid.org/0009-0001-2657-3259"
+    - given-names: Hagai
+      family-names: Bergman
+      orcid: "https://orcid.org/0000-0002-2402-6673"
+  journal: "IEEE Transactions on Neural Systems and Rehabilitation Engineering"
+  volume: 33
+  start: 2672
+  end: 2683
+  year: 2025
+  doi: "10.1109/TNSRE.2025.3582777"
