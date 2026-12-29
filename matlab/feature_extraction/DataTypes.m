@@ -1,0 +1,30 @@
+classdef DataTypes < uint32
+%DATATYPES AlphaOmega channel IDs, used by convertMPXtoMat to choose the channels to convert.
+   enumeration
+      LFP01 (10000)
+      LFP02 (10001)
+      LFP03 (10002)
+      LFP04 (10003)
+      LFP05 (10004)
+      MacroLFP01 (10005)
+      MacroLFP02 (10006)
+      MacroLFP03 (10007)
+      MacroLFP04 (10008)
+      MacroLFP05 (10009)
+      SPK01 (10256)
+      SPK02 (10257)
+      SPK03 (10258)
+      SPK04 (10259)
+      SPK05 (10260)
+      RAW01 (10384)
+      RAW02 (10385)
+      RAW03 (10386)
+      RAW04 (10387)
+      RAW05 (10388)
+      MacroRAW01 (10389)
+      MacroRAW02 (10390)
+      MacroRAW03 (10391)
+      MacroRAW04 (10392)
+      MacroRAW05 (10393)
+   end
+end
