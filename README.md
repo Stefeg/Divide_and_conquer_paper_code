@@ -1,5 +1,7 @@
 # Divide and Conquer: automatic detection of the thalamus and STN along DBS trajectories
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25757924.svg)](https://doi.org/10.5281/zenodo.25757924)
+
 Code for
 
 > Glowinsky S, Israel ZH, Heymann S, Bergman H. "Divide and Conquer: Automatic Detection of the Thalamus to
@@ -242,7 +244,14 @@ If you use this code, please cite the paper:
 }
 ```
 
-GitHub's "Cite this repository" button gives the same citation, from [CITATION.cff](CITATION.cff).
+The code itself is archived on Zenodo. To cite this exact version:
+
+> Glowinsky S. *Divide and Conquer: automatic detection of the thalamus and STN along DBS trajectories*
+> (v1.0.0). Zenodo (2026). doi:[10.5281/zenodo.25757925](https://doi.org/10.5281/zenodo.25757925)
+
+The DOI [10.5281/zenodo.25757924](https://doi.org/10.5281/zenodo.25757924) always points to the latest version.
+
+GitHub's "Cite this repository" button gives the paper citation, from [CITATION.cff](CITATION.cff).
 
 ## License
 
